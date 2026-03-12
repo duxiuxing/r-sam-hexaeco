@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameList hfsplay="">
+    <Game id="37359A"
+        en_title="Carrier Air Wing"
+        zhcn_title="F - 飞空之翼"
+        hfsplay="https://db.hfsplay.fr/games/29479-carrier-air-wing"
+        launchbox="">
+        <Rom crc32="31B0791C" bytes="1440062"
+            file_name="cawing.zip"
+            en_title="Carrier Air Wing (U.S. navy 901012 etc)"
+            zhcn_title="飞空之翼 (美国海军 901012 etc)"
+            cores-work="FinalBurn Neo" cores-not-work="FB Alpha 2012 CPS-1"
+        />
+    </Game>
+    <Game id="37363A"
+        en_title="Forgotten Worlds"
+        zhcn_title="S - 失落的世界"
+        hfsplay="https://db.hfsplay.fr/games/29482-forgotten-worlds"
+        launchbox="">
+        <Rom crc32="365B02E5" bytes="1906563"
+            file_name="forgottnue.zip"
+            en_title="Forgotten Worlds (US, B-Board 88618B-2, Rev E)"
+            zhcn_title="失落的世界 (美版, B-Board 88618B-2, 修正版E)"
+            cores-work="FinalBurn Neo" cores-not-work="FB Alpha 2012 CPS-1"
+        />
+    </Game>
+    <Game id="150815"
+        en_title="Mega Man - The Power Battle"
+        zhcn_title="L - 洛克人1 力量之战 CPS-2版"
+        hfsplay="https://db.hfsplay.fr/games/29487-megaman-the-power-battle"
+        launchbox="">
+        <Rom crc32="62035888" bytes="6900347"
+            file_name="mmancp2u.zip"
+            en_title="Mega Man - The Power Battle (951006 USA, SAMPLE Version)"
+            zhcn_title="洛克人1 力量之战 (951006 美版, 采样版)"
+            cores-work="FinalBurn Neo" cores-not-work="FB Alpha 2012 CPS-2"
+        />
+    </Game>
+</GameList>
